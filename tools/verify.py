@@ -91,10 +91,25 @@ def authors_match(paper: Paper, record: Record) -> str | None:
     return None
 
 
-def get(url: str, accept: str = "application/json") -> bytes:
+#: HTTP statuses worth retrying: rate limiting and transient server errors.
+RETRY = {429, 500, 502, 503, 504}
+
+
+def get(url: str, accept: str = "application/json", attempts: int = 5) -> bytes:
+    """GET with retries. On a 429 or a 5xx, wait for the server's Retry-After
+    (or 1, 2, 4, 8 seconds) and try again."""
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return resp.read()
+    for attempt in range(attempts):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in RETRY or attempt == attempts - 1:
+                raise
+            retry_after = (e.headers or {}).get("Retry-After", "")
+            delay = float(retry_after) if retry_after.isdigit() else 2.0**attempt
+            time.sleep(min(delay, 60.0))
+    raise AssertionError("unreachable")
 
 
 def crossref(doi: str) -> Record:
@@ -167,7 +182,7 @@ def main(argv: list[str]) -> int:
         try:
             if p.doi:
                 record = crossref(p.doi)
-                time.sleep(0.05)
+                time.sleep(0.25)  # stay under Crossref's public rate limit
             elif p.arxiv:
                 record = arxiv_records.get(p.arxiv)
                 if record is None:

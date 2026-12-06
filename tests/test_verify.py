@@ -1,3 +1,7 @@
+import io
+import urllib.error
+
+import verify
 from papers import Paper
 from verify import (
     Record,
@@ -91,3 +95,41 @@ def test_arxiv_feed_parsing():
     assert rec.title == "egg: Fast and Extensible Equality Saturation"
     assert rec.families == ["Max Willsey", "Chandrakana Nandi"]
     assert rec.year == 2020
+
+
+def test_get_retries_rate_limited_requests(monkeypatch):
+    calls = []
+
+    class Response(io.BytesIO):
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *exc):
+            return False
+
+    def fake_urlopen(req, timeout):
+        calls.append(req.full_url)
+        if len(calls) < 3:
+            raise urllib.error.HTTPError(req.full_url, 429, "Too Many Requests", {"Retry-After": "1"}, None)
+        return Response(b"ok")
+
+    slept = []
+    monkeypatch.setattr(verify.urllib.request, "urlopen", fake_urlopen)
+    monkeypatch.setattr(verify.time, "sleep", slept.append)
+    assert verify.get("https://api.crossref.org/works/x") == b"ok"
+    assert len(calls) == 3
+    assert slept == [1.0, 1.0]
+
+
+def test_get_gives_up_on_other_errors(monkeypatch):
+    def fake_urlopen(req, timeout):
+        raise urllib.error.HTTPError(req.full_url, 404, "Not Found", {}, None)
+
+    monkeypatch.setattr(verify.urllib.request, "urlopen", fake_urlopen)
+    monkeypatch.setattr(verify.time, "sleep", lambda s: None)
+    try:
+        verify.get("https://api.crossref.org/works/x")
+    except urllib.error.HTTPError as e:
+        assert e.code == 404
+    else:
+        raise AssertionError("expected an HTTPError")
