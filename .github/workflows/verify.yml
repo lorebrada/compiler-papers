@@ -1,0 +1,21 @@
+name: Verify links
+
+# Checks every entry against Crossref or arXiv: title, year and authors must
+# match, and URL-only entries must resolve. Runs monthly, and on pull requests
+# that change the list.
+on:
+  schedule:
+    - cron: "23 5 1 * *"
+  pull_request:
+    paths: ["papers.toml"]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/verify.py
