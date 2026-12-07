@@ -1,7 +1,13 @@
-# New on arXiv: the 7 days before 2026-12-06
+# New on arXiv: the 7 days before 2026-12-07
 
-33 papers from a keyword search of arXiv (cs.PL, cs.AR, cs.DC, cs.PF, cs.SE, cs.LG), newest first. Not curated: the reading list is in the main README.
+26 papers from a keyword search of arXiv (cs.PL, cs.AR, cs.DC, cs.PF, cs.SE, cs.LG), newest first. Not curated: the reading list is in the main README.
 
+- [DriftKaller: Drift-Aware PoC Migration to Downstream Linux Kernels](https://arxiv.org/abs/2612.07666) (cs.SE)  
+  Kun Hu, Nan Yang, Yiheng Cao et al., 2026-12-04 <!-- arxiv:2612.07666 -->
+- [Verified Compilation Modulo Custom Type and Function Implementations](https://arxiv.org/abs/2612.07505) (cs.PL)  
+  Jérémy Thibault, Clément Pit-Claudel, 2026-12-04 <!-- arxiv:2612.07505 -->
+- [ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews](https://arxiv.org/abs/2612.07307) (cs.SE)  
+  Peiyang Liu, Liang Wang, Nan Yang et al., 2026-12-04 <!-- arxiv:2612.07307 -->
 - [Semantically Descriptive Similarity](https://arxiv.org/abs/2612.05851) (cs.PL)  
   Oskar Hovmøller Dinesen, Christian Gram Kalhauge, 2026-12-03 <!-- arxiv:2612.05851 -->
 - [TensorLean: Formal Verification of Production GPU Kernels](https://arxiv.org/abs/2612.05654) (cs.PL)  
@@ -48,23 +54,3 @@
   Zikai Wang, Jaden Fried Fiotto-Kaufman, Adam Belfki et al., 2026-12-01 <!-- arxiv:2612.00974 -->
 - [J2KMigBench: Evaluating LLMs on Java-to-Kotlin Migration in Real-World Repositories](https://arxiv.org/abs/2612.00798) (cs.SE)  
   Moshood A. Fakorede, Marcoantoni Rubio-Gonzalez, Umar Farooq, 2026-12-01 <!-- arxiv:2612.00798 -->
-- [STAPIN and PinSight: Extending Intel Pin with Source-Level Semantics for AI-Assisted Program Analysis](https://arxiv.org/abs/2612.00363) (cs.PL)  
-  Harish Patil, Idan Shalom, Pablo Sebastian Cabot et al., 2026-11-30 <!-- arxiv:2612.00363 -->
-- [ConstraintFlow: Specifying, Verifying, and Executing DNN Certifiers](https://arxiv.org/abs/2612.00064) (cs.PL)  
-  Avaljot Singh, Yasmin Chandini Sarita, Qiuhan Gu et al., 2026-11-30 <!-- arxiv:2612.00064 -->
-- [Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for Reasoning Models](https://arxiv.org/abs/2611.41720) (cs.LG)  
-  Shuxiao Xie, Shuyang Xie, Dezhi Ran et al., 2026-11-30 <!-- arxiv:2611.41720 -->
-- [RelicBOM:Recovering SBOM Components from ELF Binaries Under Incomplete Reference Coverage](https://arxiv.org/abs/2611.41599) (cs.SE)  
-  Hanbo Yu, Xinyu Hu, Zhiwei Fu et al., 2026-11-30 <!-- arxiv:2611.41599 -->
-- [Teal: Verifiable Kernel Compilation through Instruction-Centric Lifting](https://arxiv.org/abs/2611.41077) (cs.PL)  
-  Shriram Chandran, Alexandru Calotoiu, Marcin Copik et al., 2026-11-30 <!-- arxiv:2611.41077 -->
-- [LACE: LLM-Anchored Compact Experts for Irregular Time-Series Forecasting](https://arxiv.org/abs/2611.40960) (cs.LG)  
-  Shusen Ma, Xudong Zuo, Yangchun Xie et al., 2026-11-30 <!-- arxiv:2611.40960 -->
-- [From Sequential to Dataflow: Formally-verified Compilation for Concurrent and Distributed Architectures](https://arxiv.org/abs/2611.40888) (cs.PL)  
-  Sebastian Ertel, Mohamed Elsheikh, Carmine Abate, 2026-11-30 <!-- arxiv:2611.40888 -->
-- [When Less Memory Helps: Selective Recall and Compression Pressure in Recurrent Models](https://arxiv.org/abs/2611.40596) (cs.LG)  
-  Core Francisco Park, Fuming Yang, 2026-11-30 <!-- arxiv:2611.40596 -->
-- [SheetCraft: Fine-Tuning Code Agents for Execution-Guided Spreadsheet Reasoning and Construction](https://arxiv.org/abs/2611.40353) (cs.SE)  
-  Zuowei Zhang, Xiaotian Li, Siyuan Li et al., 2026-11-30 <!-- arxiv:2611.40353 -->
-- [FormalWeaver: Dependency-Aware Translation of Formal Repositories at Scale](https://arxiv.org/abs/2611.40218) (cs.LG)  
-  Hantao Lou, Alok Singh, 2026-11-30 <!-- arxiv:2611.40218 -->
