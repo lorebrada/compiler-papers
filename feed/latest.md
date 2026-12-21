@@ -1,68 +1,52 @@
-# New on arXiv: the 7 days before 2026-12-15
+# New on arXiv: the 7 days before 2026-12-21
 
-32 papers from a keyword search of arXiv (cs.PL, cs.AR, cs.DC, cs.PF, cs.SE, cs.LG), newest first. Not curated: the reading list is in the main README.
+24 papers from a keyword search of arXiv (cs.PL, cs.AR, cs.DC, cs.PF, cs.SE, cs.LG), newest first. Not curated: the reading list is in the main README.
 
-- [No Compromise: Performance and Verification in a Certified C Compiler through Typed SSA Refinement](https://arxiv.org/abs/2612.19713) (cs.PL)  
-  Feiyang Chen, Cong Wang, Fan Long et al., 2026-12-12 <!-- arxiv:2612.19713 -->
-- [BorrowSanitizer](https://arxiv.org/abs/2612.19480) (cs.SE)  
-  Ian McCormack, Molly MacLaren, Rafayel Amirkhanyan et al., 2026-12-11 <!-- arxiv:2612.19480 -->
-- [GLAM: Graph Language for Algebraic Manipulation](https://arxiv.org/abs/2612.19429) (cs.PL)  
-  Joel Mathew Cherian, Tarun Devi, Willow Ahrens, 2026-12-11 <!-- arxiv:2612.19429 -->
-- [KCert: A Verified Optimizing Compiler for GPU Kernels](https://arxiv.org/abs/2612.18795) (cs.PL)  
-  Aananth Venkatesh, Saurabh Agarwal, Yoga Sri Varshan Varadharajan et al., 2026-12-11 <!-- arxiv:2612.18795 -->
-- [Axilicon: Lean 4 Framework for Multi-Level Hardware Verification](https://arxiv.org/abs/2612.18767) (cs.AR)  
-  Bhuvanesh S Kayarabettu, 2026-12-11 <!-- arxiv:2612.18767 -->
-- [OpenAssembler: Customized Machine Learning Compilation and Whole-Model Execution](https://arxiv.org/abs/2612.18701) (cs.PF)  
-  Qingyang Lucas Fang, 2026-12-11 <!-- arxiv:2612.18701 -->
-- [TAILOR: Tailoring Tree Ensembles with LLM-Elicited Tail Priors](https://arxiv.org/abs/2612.18315) (cs.LG)  
-  Yi Zhou, Xuan Yao, Shuping Li et al., 2026-12-11 <!-- arxiv:2612.18315 -->
-- [Accelerating Tiled Programs with Lazy Hardware (De)compression](https://arxiv.org/abs/2612.18027) (cs.AR)  
-  Pranav Dangi, Supun Kuruppu, Aritra Bagchi et al., 2026-12-11 <!-- arxiv:2612.18027 -->
-- [No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference](https://arxiv.org/abs/2612.18018) (cs.DC)  
-  Ting Sun, Yixuan Qiu, Yanru Li et al., 2026-12-11 <!-- arxiv:2612.18018 -->
-- [LISPA: LLM-Informed Soft Prior for Full-Space Compiler Autotuning](https://arxiv.org/abs/2612.17810) (cs.SE)  
-  Tingyu Ye, Huong Ha, Hongyu Zhang et al., 2026-12-11 <!-- arxiv:2612.17810 -->
-- [Distilling Tabular Outlier Foundation Models into Efficient Logic Circuits](https://arxiv.org/abs/2612.17774) (cs.LG)  
-  Tim Katzke, Dehn Xu, Jonas Sternemann et al., 2026-12-10 <!-- arxiv:2612.17774 -->
-- [Monolithic Graph Optimization and Co-Design for FPGA Vision Inference](https://arxiv.org/abs/2612.17629) (cs.AR)  
-  Uygar Ege Kocakir, H. Fatih Ugurdag, 2026-12-10 <!-- arxiv:2612.17629 -->
-- [Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents](https://arxiv.org/abs/2612.17087) (cs.PL)  
-  Karuna Grewal, P. Brighten Godfrey, Justin Hsu et al., 2026-12-10 <!-- arxiv:2612.17087 -->
-- [Reinforcement Learning for Memory-Aware Equivalence Checking of Quantum Circuits](https://arxiv.org/abs/2612.16973) (cs.LG)  
-  Suhaib Al-Rousan, Christian Schilling, Max Tschaikowski et al., 2026-12-10 <!-- arxiv:2612.16973 -->
-- [PLINK: Verified Constraint Generation for the PLONK zkSNARK](https://arxiv.org/abs/2612.16964) (cs.PL)  
-  Pablo Castellanos-García, Ignacio Cascudo, Dario Fiore et al., 2026-12-10 <!-- arxiv:2612.16964 -->
-- [KVCC: Compiling KV Cache Optimizations into Production Inference Engines](https://arxiv.org/abs/2612.16243) (cs.LG)  
-  Yuyang Huang, Yuhan Liu, Rui Zhang et al., 2026-12-10 <!-- arxiv:2612.16243 -->
-- [Differentiable renewal networks for learning interpretable non-Markovian dynamics](https://arxiv.org/abs/2612.16195) (cs.LG)  
-  Aurelien Pelissier, 2026-12-10 <!-- arxiv:2612.16195 -->
-- [ReTRY: Reusable Tree Representations Yielding Explanations across Interaction Orders and Indices](https://arxiv.org/abs/2612.16101) (cs.LG)  
-  Ungsik Kim, Wooseung Kang, Sangmin Choi et al., 2026-12-10 <!-- arxiv:2612.16101 -->
-- [SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse](https://arxiv.org/abs/2612.16000) (cs.DC)  
-  Rocky Wang, Yuetao Jiang, Bin Liang et al., 2026-12-10 <!-- arxiv:2612.16000 -->
-- [Hardware Hallucinations: When Code Agents Fabricate Hardware Facts](https://arxiv.org/abs/2612.19170) (cs.AR)  
-  Yongjie Qian, Ke Gao, Yize Wu et al., 2026-12-09 <!-- arxiv:2612.19170 -->
-- [Cotangent Caching: Fast and Certified Many-Cotangent Differentiation for Recurrent Language Models](https://arxiv.org/abs/2612.15311) (cs.LG)  
-  Songhe Wang, David J. Miller, 2026-12-09 <!-- arxiv:2612.15311 -->
-- [Software Techniques to Accelerate Sparse Layers in Very Large Embedding Models](https://arxiv.org/abs/2612.15081) (cs.AR)  
-  Ji Kim, Anlun Xu, Peitian Pan et al., 2026-12-09 <!-- arxiv:2612.15081 -->
-- [KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs](https://arxiv.org/abs/2612.15049) (cs.PL)  
-  Zhuoran Li, Wei Kong, Xuxiao Yang et al., 2026-12-09 <!-- arxiv:2612.15049 -->
-- [pqc-mlir: Performance-Portable Compilation of Post-Quantum Cryptography Across CPU Architectures](https://arxiv.org/abs/2612.14665) (cs.PL)  
-  Hsuan-Yun Hung, Jenq-Kuen Lee, Jia-Hui Su, 2026-12-09 <!-- arxiv:2612.14665 -->
-- [SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation](https://arxiv.org/abs/2612.14607) (cs.LG)  
-  Xukun Qin, Pingrui Zhang, Haotian Wang et al., 2026-12-09 <!-- arxiv:2612.14607 -->
-- [ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation](https://arxiv.org/abs/2612.14428) (cs.DC)  
-  Jiahao Wang, Kaixi Zhang, Shitong Chen et al., 2026-12-09 <!-- arxiv:2612.14428 -->
-- [TimelyRT: Compiling LLM Serving Engines with Explicit Time](https://arxiv.org/abs/2612.14413) (cs.DC)  
-  Zhuohang Bian, Xuxiao Yang, Zhuoran Li et al., 2026-12-09 <!-- arxiv:2612.14413 -->
-- [StateCake: Compiling Versioned Recurrent State for Branched LLM Inference](https://arxiv.org/abs/2612.14411) (cs.DC)  
-  Feiyang Wu, Zhuohang Bian, Youwei Zhuo, 2026-12-09 <!-- arxiv:2612.14411 -->
-- [Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild](https://arxiv.org/abs/2612.14408) (cs.LG)  
-  Hantao Lou, Zhe Ye, Hao Wang et al., 2026-12-09 <!-- arxiv:2612.14408 -->
-- [Four-Boundary Assurance for Authorization Compilation Across Data Platforms](https://arxiv.org/abs/2612.14398) (cs.SE)  
-  Chunhui Shi, 2026-12-09 <!-- arxiv:2612.14398 -->
-- [What Does 100% Functional Coverage Guarantee? Measuring and Achieving Closure Soundness in RTL Verification](https://arxiv.org/abs/2612.14358) (cs.AR)  
-  Veni Mohan, 2026-12-09 <!-- arxiv:2612.14358 -->
-- [LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168) (cs.LG)  
-  Tianle Liu, Zeyu Wang, Sihan Liu et al., 2026-12-09 <!-- arxiv:2612.14168 -->
+- [AIEHalide: Compiling Halide to Spatial NPU Dataflow with Constrained Autoscheduling](https://arxiv.org/abs/2612.30896) (cs.DC)  
+  Abnikant Singh, Suresh Purini, 2026-12-18 <!-- arxiv:2612.30896 -->
+- [Compile-Time Loading Calibration for Tall ReRAM Crossbars with 2-Bit Block-Scaled Weights](https://arxiv.org/abs/2612.30649) (cs.AR)  
+  Shaivi Nandi, Madhav Rao, 2026-12-18 <!-- arxiv:2612.30649 -->
+- [The Cost of Symmetry: Universality and Hardness for Permutation-Invariant Neural Networks](https://arxiv.org/abs/2612.30403) (cs.LG)  
+  Dashiell Bhattacharyya, 2026-12-18 <!-- arxiv:2612.30403 -->
+- [AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators](https://arxiv.org/abs/2612.29913) (cs.AR)  
+  Zhouhua Xie, Jeffrey Yu, Steve Dai et al., 2026-12-18 <!-- arxiv:2612.29913 -->
+- [SCHEMA: Hierarchical Reinforcement Learning for Scheduling Under Communication Contention](https://arxiv.org/abs/2612.29590) (cs.DC)  
+  Asiye Baghbani, Mohamed Chaaben, Bradley Venables et al., 2026-12-17 <!-- arxiv:2612.29590 -->
+- [Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training](https://arxiv.org/abs/2612.29491) (cs.LG)  
+  Weize Liu, Yunhao Wang, Zongxia Li et al., 2026-12-17 <!-- arxiv:2612.29491 -->
+- [CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels](https://arxiv.org/abs/2612.29125) (cs.SE)  
+  Mahadi Hasan, Anamul Hoque Emtiaj, Xiayan Ji et al., 2026-12-17 <!-- arxiv:2612.29125 -->
+- [DeciTrain: Scheduling Decentralized LLM Training with Specialized Decision Models](https://arxiv.org/abs/2612.28692) (cs.DC)  
+  Zihan Chang, Shuibing He, Weixu Zong et al., 2026-12-17 <!-- arxiv:2612.28692 -->
+- [Proof-producing Derivation of a Modern Regular Expression Matcher in Rocq](https://arxiv.org/abs/2612.28652) (cs.PL)  
+  Kacper F. Korban, Aurèle Barrière, Clément Pit-Claudel, 2026-12-17 <!-- arxiv:2612.28652 -->
+- [A Compiler for Position-independent KV Cache Reuse](https://arxiv.org/abs/2612.28635) (cs.PL)  
+  Leonardo Hernandez Cano, Jacob LoRocco, Hendrik Strobelt et al., 2026-12-17 <!-- arxiv:2612.28635 -->
+- [AGENTDIVER: Auditing LLM Agent Execution from a Program-Analysis Perspective](https://arxiv.org/abs/2612.28485) (cs.PL)  
+  Jincheng Wang, Min Zheng, Zhuohua Li, 2026-12-16 <!-- arxiv:2612.28485 -->
+- [Testing Compiler-Library Hand-offs: Bias Fusion in TorchInductor with a Two-Sided Replay Guard](https://arxiv.org/abs/2612.27706) (cs.SE)  
+  Hanyu Liao, Ziquan Guo, Hua Zhou, 2026-12-16 <!-- arxiv:2612.27706 -->
+- [Advancing Agentic Code Generation and Optimization for AMD AI Engines](https://arxiv.org/abs/2612.27623) (cs.AR)  
+  Shixin Ji, Xingzhen Chen, Ye Yuan et al., 2026-12-16 <!-- arxiv:2612.27623 -->
+- [Inlining MLIR with Machine Learning Guided Optimization](https://arxiv.org/abs/2612.27620) (cs.PL)  
+  Andrew Kallai, Sunita Chandrasekaran, 2026-12-16 <!-- arxiv:2612.27620 -->
+- [From Selection to Synthesis: LLM-Guided Tuning of MPI Collectives](https://arxiv.org/abs/2612.26679) (cs.DC)  
+  Sascha Hunold, 2026-12-16 <!-- arxiv:2612.26679 -->
+- [Testing the Isabelle Ecosystem: An Empirical Study](https://arxiv.org/abs/2612.26284) (cs.SE)  
+  Mohammad Abdulaziz, Enzo Bestetti, Karine Even-Mendoza et al., 2026-12-16 <!-- arxiv:2612.26284 -->
+- [Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data](https://arxiv.org/abs/2612.26234) (cs.LG)  
+  Luis Sobrecueva Menendez, 2026-12-16 <!-- arxiv:2612.26234 -->
+- [Harness engineering as a capacity substitute for small language models on commodity hardware](https://arxiv.org/abs/2612.27703) (cs.SE)  
+  Abdüssamet Sökel, 2026-12-15 <!-- arxiv:2612.27703 -->
+- [Tailor: Compiling Triton and PyTorch for a Configurable Open GPU](https://arxiv.org/abs/2612.25381) (cs.DC)  
+  Chihyo Ahn, Shinnung Jeong, Hyesoon Kim, 2026-12-15 <!-- arxiv:2612.25381 -->
+- [Legate: Trust-Boundary Conformance Testing for AI-Integrated Software](https://arxiv.org/abs/2612.25269) (cs.SE)  
+  Debjyoti Paul, 2026-12-15 <!-- arxiv:2612.25269 -->
+- [Beyond Stateless Composition: Disentangling Interface Compliance and Stateful Transfer in Cyclic Control Code Generation](https://arxiv.org/abs/2612.24976) (cs.SE)  
+  Wei Zhang, Jian Yang, Mu Li et al., 2026-12-15 <!-- arxiv:2612.24976 -->
+- [Reducing Photonic Accelerator Reprogramming by Aligning Consecutive Matrix Decompositions](https://arxiv.org/abs/2612.24764) (cs.AR)  
+  Ali Suvizi, Srinija Ramichetty, Ege Dogan et al., 2026-12-15 <!-- arxiv:2612.24764 -->
+- [Tacit: Learning to Learn from a Poor Gradient for Forward-Only Document Internalization](https://arxiv.org/abs/2612.23880) (cs.LG)  
+  Zhiyuan Gu, Xinxin Hu, Zehan Chen et al., 2026-12-15 <!-- arxiv:2612.23880 -->
+- [Optimization-Targeted Fuzzing of Closed-Source CUDA Compilers with Parameterized Templates](https://arxiv.org/abs/2612.23848) (cs.SE)  
+  Xingzhi Zhang, Wai Kin Wong, Dongwei Xiao et al., 2026-12-15 <!-- arxiv:2612.23848 -->
