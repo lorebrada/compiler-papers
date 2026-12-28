@@ -1,52 +1,56 @@
-# New on arXiv: the 7 days before 2026-12-21
+# New on arXiv: the 7 days before 2026-12-28
 
-24 papers from a keyword search of arXiv (cs.PL, cs.AR, cs.DC, cs.PF, cs.SE, cs.LG), newest first. Not curated: the reading list is in the main README.
+26 papers from a keyword search of arXiv (cs.PL, cs.AR, cs.DC, cs.PF, cs.SE, cs.LG), newest first. Not curated: the reading list is in the main README.
 
-- [AIEHalide: Compiling Halide to Spatial NPU Dataflow with Constrained Autoscheduling](https://arxiv.org/abs/2612.30896) (cs.DC)  
-  Abnikant Singh, Suresh Purini, 2026-12-18 <!-- arxiv:2612.30896 -->
-- [Compile-Time Loading Calibration for Tall ReRAM Crossbars with 2-Bit Block-Scaled Weights](https://arxiv.org/abs/2612.30649) (cs.AR)  
-  Shaivi Nandi, Madhav Rao, 2026-12-18 <!-- arxiv:2612.30649 -->
-- [The Cost of Symmetry: Universality and Hardness for Permutation-Invariant Neural Networks](https://arxiv.org/abs/2612.30403) (cs.LG)  
-  Dashiell Bhattacharyya, 2026-12-18 <!-- arxiv:2612.30403 -->
-- [AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators](https://arxiv.org/abs/2612.29913) (cs.AR)  
-  Zhouhua Xie, Jeffrey Yu, Steve Dai et al., 2026-12-18 <!-- arxiv:2612.29913 -->
-- [SCHEMA: Hierarchical Reinforcement Learning for Scheduling Under Communication Contention](https://arxiv.org/abs/2612.29590) (cs.DC)  
-  Asiye Baghbani, Mohamed Chaaben, Bradley Venables et al., 2026-12-17 <!-- arxiv:2612.29590 -->
-- [Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training](https://arxiv.org/abs/2612.29491) (cs.LG)  
-  Weize Liu, Yunhao Wang, Zongxia Li et al., 2026-12-17 <!-- arxiv:2612.29491 -->
-- [CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels](https://arxiv.org/abs/2612.29125) (cs.SE)  
-  Mahadi Hasan, Anamul Hoque Emtiaj, Xiayan Ji et al., 2026-12-17 <!-- arxiv:2612.29125 -->
-- [DeciTrain: Scheduling Decentralized LLM Training with Specialized Decision Models](https://arxiv.org/abs/2612.28692) (cs.DC)  
-  Zihan Chang, Shuibing He, Weixu Zong et al., 2026-12-17 <!-- arxiv:2612.28692 -->
-- [Proof-producing Derivation of a Modern Regular Expression Matcher in Rocq](https://arxiv.org/abs/2612.28652) (cs.PL)  
-  Kacper F. Korban, Aurèle Barrière, Clément Pit-Claudel, 2026-12-17 <!-- arxiv:2612.28652 -->
-- [A Compiler for Position-independent KV Cache Reuse](https://arxiv.org/abs/2612.28635) (cs.PL)  
-  Leonardo Hernandez Cano, Jacob LoRocco, Hendrik Strobelt et al., 2026-12-17 <!-- arxiv:2612.28635 -->
-- [AGENTDIVER: Auditing LLM Agent Execution from a Program-Analysis Perspective](https://arxiv.org/abs/2612.28485) (cs.PL)  
-  Jincheng Wang, Min Zheng, Zhuohua Li, 2026-12-16 <!-- arxiv:2612.28485 -->
-- [Testing Compiler-Library Hand-offs: Bias Fusion in TorchInductor with a Two-Sided Replay Guard](https://arxiv.org/abs/2612.27706) (cs.SE)  
-  Hanyu Liao, Ziquan Guo, Hua Zhou, 2026-12-16 <!-- arxiv:2612.27706 -->
-- [Advancing Agentic Code Generation and Optimization for AMD AI Engines](https://arxiv.org/abs/2612.27623) (cs.AR)  
-  Shixin Ji, Xingzhen Chen, Ye Yuan et al., 2026-12-16 <!-- arxiv:2612.27623 -->
-- [Inlining MLIR with Machine Learning Guided Optimization](https://arxiv.org/abs/2612.27620) (cs.PL)  
-  Andrew Kallai, Sunita Chandrasekaran, 2026-12-16 <!-- arxiv:2612.27620 -->
-- [From Selection to Synthesis: LLM-Guided Tuning of MPI Collectives](https://arxiv.org/abs/2612.26679) (cs.DC)  
-  Sascha Hunold, 2026-12-16 <!-- arxiv:2612.26679 -->
-- [Testing the Isabelle Ecosystem: An Empirical Study](https://arxiv.org/abs/2612.26284) (cs.SE)  
-  Mohammad Abdulaziz, Enzo Bestetti, Karine Even-Mendoza et al., 2026-12-16 <!-- arxiv:2612.26284 -->
-- [Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data](https://arxiv.org/abs/2612.26234) (cs.LG)  
-  Luis Sobrecueva Menendez, 2026-12-16 <!-- arxiv:2612.26234 -->
-- [Harness engineering as a capacity substitute for small language models on commodity hardware](https://arxiv.org/abs/2612.27703) (cs.SE)  
-  Abdüssamet Sökel, 2026-12-15 <!-- arxiv:2612.27703 -->
-- [Tailor: Compiling Triton and PyTorch for a Configurable Open GPU](https://arxiv.org/abs/2612.25381) (cs.DC)  
-  Chihyo Ahn, Shinnung Jeong, Hyesoon Kim, 2026-12-15 <!-- arxiv:2612.25381 -->
-- [Legate: Trust-Boundary Conformance Testing for AI-Integrated Software](https://arxiv.org/abs/2612.25269) (cs.SE)  
-  Debjyoti Paul, 2026-12-15 <!-- arxiv:2612.25269 -->
-- [Beyond Stateless Composition: Disentangling Interface Compliance and Stateful Transfer in Cyclic Control Code Generation](https://arxiv.org/abs/2612.24976) (cs.SE)  
-  Wei Zhang, Jian Yang, Mu Li et al., 2026-12-15 <!-- arxiv:2612.24976 -->
-- [Reducing Photonic Accelerator Reprogramming by Aligning Consecutive Matrix Decompositions](https://arxiv.org/abs/2612.24764) (cs.AR)  
-  Ali Suvizi, Srinija Ramichetty, Ege Dogan et al., 2026-12-15 <!-- arxiv:2612.24764 -->
-- [Tacit: Learning to Learn from a Poor Gradient for Forward-Only Document Internalization](https://arxiv.org/abs/2612.23880) (cs.LG)  
-  Zhiyuan Gu, Xinxin Hu, Zehan Chen et al., 2026-12-15 <!-- arxiv:2612.23880 -->
-- [Optimization-Targeted Fuzzing of Closed-Source CUDA Compilers with Parameterized Templates](https://arxiv.org/abs/2612.23848) (cs.SE)  
-  Xingzhi Zhang, Wai Kin Wong, Dongwei Xiao et al., 2026-12-15 <!-- arxiv:2612.23848 -->
+- [TEMPO: Bridging Signal Temporal Logic and Stream Processing for Scalable Monitoring](https://arxiv.org/abs/2612.40870) (cs.DC)  
+  Vincenzo Gulisano, Laura Nenzi, Simone Silvetti et al., 2026-12-24 <!-- arxiv:2612.40870 -->
+- [DeRTL: Decoupling Design Reasoning from Implementation for Agentic RTL Generation](https://arxiv.org/abs/2612.40697) (cs.AR)  
+  Yan Tan, Xiangchen Meng, Zijun Jiang et al., 2026-12-24 <!-- arxiv:2612.40697 -->
+- [eTorch-QNN: An Open and Extendable Low-Bit LLM Deployment Framework with ExecuTorch and QNN on Qualcomm NPUs](https://arxiv.org/abs/2612.40642) (cs.AR)  
+  Runjing Song, Mengxiao Liu, Jiapeng Tang et al., 2026-12-24 <!-- arxiv:2612.40642 -->
+- [CARGO: Capacity-Aligned Routing via Generated Orders for the k-Delivery Traveling Salesman Problem](https://arxiv.org/abs/2612.40635) (cs.LG)  
+  Jiajun He, 2026-12-24 <!-- arxiv:2612.40635 -->
+- [An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module](https://arxiv.org/abs/2612.40572) (cs.AR)  
+  Trong-An Bui, Wei-Ming Chen, Shu-Hung Chou et al., 2026-12-24 <!-- arxiv:2612.40572 -->
+- [An Emulator Without Proprietary ROMs: Rebuilding the Firmware of the Commodore 64](https://arxiv.org/abs/2612.40406) (cs.SE)  
+  Stephan M. Günther, 2026-12-24 <!-- arxiv:2612.40406 -->
+- [When Does Gradient Descent Find the Fastest Algorithm? Energy, Dynamics, and Catalysis](https://arxiv.org/abs/2612.39951) (cs.LG)  
+  Wenkai Han, 2026-12-23 <!-- arxiv:2612.39951 -->
+- [From Pragmas to Tensix: Compiling OpenMP and OpenACC HPC codes for Tenstorrent accelerators](https://arxiv.org/abs/2612.39925) (cs.DC)  
+  Jake Davies, Nick Brown, 2026-12-23 <!-- arxiv:2612.39925 -->
+- [Evaluating Energy and Performance on a MareNostrum Partition Based on NVIDIA Grace](https://arxiv.org/abs/2612.39342) (cs.DC)  
+  Majesa Trimmel, Fabio Banchelli, David Vicente et al., 2026-12-23 <!-- arxiv:2612.39342 -->
+- [ENIGMA: Equivalent but Non-Isomorphic Computational Graphs for Model Training Acceleration -- LLM-Guided Optimization of Step Time, Peak Memory, and Numerical Error](https://arxiv.org/abs/2612.38482) (cs.LG)  
+  Zheng Li, Jerry Cheng, Huanying Helen Gu, 2026-12-23 <!-- arxiv:2612.38482 -->
+- [EvoFFT: Evolutionary Multi-Objective Design Space Exploration of Mixed-Precision FFT Architectures for RISC-V Systems](https://arxiv.org/abs/2612.38323) (cs.AR)  
+  Shaivi Nandi, H. Rohan Kamath, Madhav Rao, 2026-12-23 <!-- arxiv:2612.38323 -->
+- [Codelets: One Source for Device-Side Asynchronous Execution and Synchronous Fallback](https://arxiv.org/abs/2612.38223) (cs.AR)  
+  Jiangning Liu, Hao Liu, 2026-12-23 <!-- arxiv:2612.38223 -->
+- [Understanding API Breaking Changes in Quantum Software: From Empirical Analysis to Agentic Migration](https://arxiv.org/abs/2612.38056) (cs.SE)  
+  Haruto Ohto, Yuta Ishimoto, Shinji Kusumoto, 2026-12-22 <!-- arxiv:2612.38056 -->
+- [AutoKernel: Crossing the Opaque Custom-Call Wall via HLO-Boundary-Aware Bi-Level Optimization on Cloud TPU v7x](https://arxiv.org/abs/2612.38023) (cs.AR)  
+  Rabimba Karanjai, 2026-12-22 <!-- arxiv:2612.38023 -->
+- [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](https://arxiv.org/abs/2612.37731) (cs.PL)  
+  Zhiyang Chen, Fan Long, Zhendong Su, 2026-12-22 <!-- arxiv:2612.37731 -->
+- [Computing Each Sequence Context Once: Content-Addressed Convolution for Cohort-Scale Genomic Sequence Models](https://arxiv.org/abs/2612.37554) (cs.DC)  
+  Taolue Yang, Youyuan Liu, Bo Jiang et al., 2026-12-22 <!-- arxiv:2612.37554 -->
+- [Synthetic benchmarks for estimating the peak achievable performance of Moore Threads S80 and S70 accelerators](https://arxiv.org/abs/2612.37515) (cs.PF)  
+  Gang Yu, Maxim A. Krivov, 2026-12-22 <!-- arxiv:2612.37515 -->
+- [Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers](https://arxiv.org/abs/2612.37426) (cs.LG)  
+  Xiaoyu Li, Chiwun Yang, Penghao Jiang et al., 2026-12-22 <!-- arxiv:2612.37426 -->
+- [MarkFuse: Language-Agnostic Synthesis of Fused Kernels from Declarative Markdown Expressions](https://arxiv.org/abs/2612.37354) (cs.PL)  
+  Harsh Kumar, 2026-12-22 <!-- arxiv:2612.37354 -->
+- [FP32 In, 1e-10 Out: Conjugate Gradients on a Wafer](https://arxiv.org/abs/2612.37149) (cs.DC)  
+  Daniel Renschler, Jonathan Schäfer, Jona Schober et al., 2026-12-22 <!-- arxiv:2612.37149 -->
+- [When LLMs Are the Compiler: Evaluating the Faithfulness of LLM-Generated Prompt Maps](https://arxiv.org/abs/2612.37100) (cs.SE)  
+  Tobias Kiecker, Cedric Richter, Lars Grunske, 2026-12-22 <!-- arxiv:2612.37100 -->
+- [MAGOS: An Autonomous Megakernel Agent for Jointly Optimizing Task Graphs, Operators, and Schedules](https://arxiv.org/abs/2612.36795) (cs.DC)  
+  Xingbo Gao, Lingxiao Ma, Yunchao Jiang et al., 2026-12-22 <!-- arxiv:2612.36795 -->
+- [Discovering Recurring Tasks in Language Model Agent Logs by Clustering Execution Traces](https://arxiv.org/abs/2612.36633) (cs.SE)  
+  Jorge García-Carrasco, Alejandro Maté, Juan Trujillo, 2026-12-22 <!-- arxiv:2612.36633 -->
+- [einsum++: An Optimizing Generalized Einsum Compiler](https://arxiv.org/abs/2612.36277) (cs.LG)  
+  Risi Kondor, 2026-12-22 <!-- arxiv:2612.36277 -->
+- [LITHE: Lattice-Indexed Twin Hadamard Encoding for Diffusion Personalization](https://arxiv.org/abs/2612.36193) (cs.LG)  
+  Jian Jiang, Oya Celiktutan, Yaohui Wang et al., 2026-12-22 <!-- arxiv:2612.36193 -->
+- [ARTISAN: Unlocking LLM Kernel Optimization on Hardware Agents Have Yet to Master](https://arxiv.org/abs/2612.36066) (cs.LG)  
+  Yufan Du, Xuanfei Ren, Shaojie Xiang et al., 2026-12-22 <!-- arxiv:2612.36066 -->
